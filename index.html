@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parte — Knotyho trápenie</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            background: #1a1a1a;
+            color: #d4c9a8;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+        }
+        .parte {
+            max-width: 600px;
+            width: 100%;
+            background: #0f0f0f;
+            border: 2px solid #2a2a2a;
+            padding: 4rem 3rem;
+            text-align: center;
+            position: relative;
+            box-shadow: 0 0 60px rgba(0,0,0,0.8);
+        }
+        .parte::before {
+            content: "⚰️";
+            position: absolute;
+            top: -20px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 2rem;
+        }
+        .parte::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            border: 1px solid #333;
+            pointer-events: none;
+        }
+        .ornament {
+            font-size: 1.5rem;
+            color: #444;
+            letter-spacing: 1rem;
+            margin: 1rem 0;
+        }
+        h1 {
+            font-size: 2.2rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            color: #e8dcc8;
+            text-transform: uppercase;
+            letter-spacing: 0.3rem;
+        }
+        .subtitle {
+            font-size: 0.9rem;
+            color: #777;
+            font-style: italic;
+            margin-bottom: 2rem;
+            border-bottom: 1px solid #2a2a2a;
+            padding-bottom: 1.5rem;
+        }
+        .notice {
+            font-size: 1rem;
+            line-height: 1.8;
+            color: #c4b99a;
+            margin-bottom: 2rem;
+        }
+        .notice strong { color: #e8dcc8; }
+        .notice em { color: #888; }
+        .details {
+            text-align: left;
+            margin: 2rem 0;
+            padding: 1.5rem 0;
+            border-top: 1px solid #2a2a2a;
+            border-bottom: 1px solid #2a2a2a;
+        }
+        .details p {
+            margin: 0.8rem 0;
+            line-height: 1.6;
+            font-size: 0.95rem;
+            color: #b0a888;
+        }
+        .details .label {
+            color: #777;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1rem;
+        }
+        .signature {
+            margin-top: 2rem;
+            font-style: italic;
+            color: #888;
+            font-size: 0.9rem;
+        }
+        .signature .names {
+            margin-top: 0.5rem;
+            font-style: normal;
+            font-size: 1.1rem;
+            color: #c4b99a;
+        }
+        .meta {
+            margin-top: 3rem;
+            font-size: 0.7rem;
+            color: #444;
+        }
+        .meta a { color: #666; }
+        .badge {
+            display: inline-block;
+            margin-top: 1rem;
+            padding: 0.2rem 0.6rem;
+            border: 1px solid #333;
+            font-size: 0.7rem;
+            color: #555;
+            letter-spacing: 0.05rem;
+        }
+        @media (max-width: 600px) {
+            .parte { padding: 3rem 1.5rem; }
+            h1 { font-size: 1.6rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="parte">
+        <div class="ornament">† &nbsp; † &nbsp; †</div>
+        <h1>Parte</h1>
+        <div class="subtitle">Posledná rozlúčka s nádejou na uznanie</div>
+
+        <div class="notice">
+            <p>
+                S hlbokým <strong>zármutkom</strong> a <em>(možno prehnanou)</em> dávkou irónie oznamujeme všetkým 
+                priateľom, známym a najmä <strong>Matejovi "the narušiteľ" Masarykovi</strong>, 
+                že <strong>Knotyho</strong> to začalo <strong>trapiť</strong>.
+            </p>
+        </div>
+
+        <div class="details">
+            <p><span class="label">Miesto trápenia</span><br>Discord server, kanál #general</p>
+            <p><span class="label">Dátum trápenia</span><br>13. mája 2026, okolo 10:40</p>
+            <p><span class="label">Príčina trápenia</span><br>
+                Dlhodobý pocit, že si podľa Mateja len "hrajú",<br>
+                zatiaľ čo on prišiel s niečím "gramotným a premysleným produktom" — Cloudiou —<br>
+                a teraz nevie, či to niekto berie vážne.
+            </p>
+            <p><span class="label">Svedkovia</span><br>
+                MatusBoha — "ja si tiež myslím"<br>
+                MatusBoha (znova) — vyjadril sústrasť formou ironického repa na Verceli
+            </p>
+        </div>
+
+        <div class="notice">
+            <p>
+                "Mám taký pocit, že Matej nám moc nevěří," povedal Knoty.<br>
+                "To je vždycky že si 'hrajeme' a tak.<br>
+                A teď jsem přišel s něčím 'gramotným'."<br>
+                Trochu ho to trápí.
+            </p>
+        </div>
+
+        <div class="signature">
+            Posledná rozlúčka sa koná na adrese <strong>osobne.vercel.app</strong>,<br>
+            prípadne <strong>osobne-fix.vercel.app</strong>,<br>
+            alebo v najbližšej krčme, ak sa niekedy dohodnú.
+            <div class="names">
+                Knoty, MatusBoha & spol.<br>
+                <span style="font-size:0.7rem;color:#555;">(feat. Cloudia, ktorá ostala navždy len nápadom)</span>
+            </div>
+        </div>
+
+        <div class="badge">"Hrajeme si" — motto generačného nedorozumenia</div>
+
+        <div class="meta">
+            <a href="https://osobne.vercel.app">osobne</a> · 
+            <a href="https://osobne-fix.vercel.app">osobne-fix</a> · 
+            <a href="https://preco-nie.vercel.app">preco-nie</a><br>
+            <a href="https://github.com/Knoty92/knotyho-trapar">GitHub</a><br>
+            <span>∀ problém ∃ repo ∪ Vercel deploy</span>
+        </div>
+    </div>
+</body>
+</html>
